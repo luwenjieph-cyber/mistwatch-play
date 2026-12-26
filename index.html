@@ -51,9 +51,9 @@ function show(save){
  document.documentElement.lang=l;document.title=t.title+' · '+t.arcade;
  el('meta[name=description]').content=t.desc;
  el('#back').textContent='← '+t.back;el('#back').href='../wenjie-games/'+q;
- el('#genre').textContent=early[l][0]+' · R24 · '+t.genre;el('#poster').textContent=early[l][1]+' ↗';el('h1').textContent=t.title;
+ el('#genre').textContent=early[l][0]+' · R24.1 · '+t.genre;el('#poster').textContent=early[l][1]+' ↗';el('h1').textContent=t.title;
  el('#start span').textContent=t.start;el('#again').textContent=t.start+' →';
- const u=new URL('game.html',location.href);u.search=location.search;u.searchParams.delete('game');u.searchParams.set('lang',g);u.searchParams.set('v','R24');u.hash=location.hash;
+ const u=new URL('game.html',location.href);u.search=location.search;u.searchParams.delete('game');u.searchParams.set('lang',g);u.searchParams.set('v','R24.1');u.hash=location.hash;
  el('#start').href=el('#again').href=u.href;
  el('label').textContent=t.prompt;el('p').textContent=t.desc;el('h2').textContent=t.how;
  el('#scene').src='scene-'+g+'.jpg';el('#scene').alt=t.title+' · '+t.shot;
